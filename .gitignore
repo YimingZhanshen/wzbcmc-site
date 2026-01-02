@@ -1,0 +1,21 @@
+# Node
+node_modules/
+
+# PHP / general
+vendor/
+composer.lock
+.env
+*.log
+.idea/
+.vscode/
+
+# Cache / build
+cache/
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Apache/PHP secrets
+.htpasswd
